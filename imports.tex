@@ -1,0 +1,91 @@
+%filepath: c:\Users\lcrip\Desktop\Laborbericht Vorlage\imports.tex
+%!TeX root = c:\Users\lcrip\Desktop\Laborbericht Vorlage\main.tex
+
+%----------------------------------------------------------------------------------------------------------------
+%										DEFINITIONEN
+%----------------------------------------------------------------------------------------------------------------
+
+\documentclass[a4paper, 11pt, titlepage]{article}
+\usepackage[ngerman]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[top=2.5cm, bottom=2cm, left=2.5cm, right=2.5cm]{geometry}
+\usepackage{setspace}
+\usepackage{ulem}
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage{caption}
+\usepackage{pdfpages}
+\usepackage{textcomp}
+\usepackage{amsmath}
+\usepackage{upgreek}
+\usepackage{tabularx}
+\usepackage{arydshln}
+\usepackage{float}
+\usepackage{color}
+\usepackage{hyperref}
+\linespread{1.15}
+\usepackage{fancyhdr}
+\usepackage[T1]{fontenc}
+\usepackage{amsfonts}
+\parindent0pt
+\pagestyle{headings}
+\pagestyle{fancy}
+\usepackage{blindtext}
+\usepackage{trfsigns}
+\usepackage{trsym}
+\usepackage{siunitx}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[ngerman]{babel}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{siunitx}
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{gensymb}
+\geometry{a4paper, margin=2.5cm}
+\usepackage{pgfplots}
+
+
+%----------------------------------------------------------------------------------------------------------------
+%		EINSTELLUNGEN für C-Code
+%----------------------------------------------------------------------------------------------------------------
+
+\usepackage{xcolor}
+\usepackage{listings}
+
+\definecolor{mGreen}{rgb}{0,0.6,0}
+\definecolor{mGray}{rgb}{0.5,0.5,0.5}
+\definecolor{mPurple}{rgb}{0.68,0.08,0.34}
+\definecolor{mBlue}{rgb}{0,0,1}
+\definecolor{backgroundColour}{rgb}{0.98,0.98,0.98}
+
+\lstdefinestyle{CStyle}
+{
+    backgroundcolor=\color{backgroundColour},   
+    commentstyle=\color{mGreen},
+    keywordstyle=\color{mPurple},
+    numberstyle=\tiny\color{mGray},
+    stringstyle=\color{mBlue},
+    basicstyle=\footnotesize,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2,
+    language=C
+}
